@@ -21,6 +21,15 @@
                 "operationId": "b8264295d11387ed9e14c7e411eec204",
                 "parameters": [
                     {
+                        "name": "page",
+                        "in": "query",
+                        "required": false,
+                        "schema": {
+                            "type": "integer",
+                            "default": 1
+                        }
+                    },
+                    {
                         "name": "per_page",
                         "in": "query",
                         "required": false,

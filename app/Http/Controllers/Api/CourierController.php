@@ -32,6 +32,7 @@ class CourierController extends Controller
      *     path="/api/couriers",
      *     tags={"Couriers"},
      *     summary="Daftar kurir (paginated, search, filter level, sort)",
+     *     @OA\Parameter(name="page", in="query", required=false, @OA\Schema(type="integer", default=1)),
      *     @OA\Parameter(name="per_page", in="query", required=false, @OA\Schema(type="integer", default=15)),
      *     @OA\Parameter(name="search", in="query", required=false, description="Cari nama multi-kata (misal: budi agung)", @OA\Schema(type="string")),
      *     @OA\Parameter(name="level", in="query", required=false, description="Filter level dipisah koma (misal: 2,3)", @OA\Schema(type="string")),
